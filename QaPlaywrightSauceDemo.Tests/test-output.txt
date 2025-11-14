@@ -1,0 +1,122 @@
+  Determinando os projetos a serem restaurados...
+  Todos os projetos estão atualizados para restauração.
+  QaPlaywrightSauceDemo.Tests -> /Users/elianags/Documents/QaPlaywrightSauceDemo/QaPlaywrightSauceDemo.Tests/bin/Debug/net8.0/QaPlaywrightSauceDemo.Tests.dll
+Execução de teste para /Users/elianags/Documents/QaPlaywrightSauceDemo/QaPlaywrightSauceDemo.Tests/bin/Debug/net8.0/QaPlaywrightSauceDemo.Tests.dll (.NETCoreApp,Version=v8.0)
+Versão do VSTest 17.11.1 (arm64)
+
+Iniciando execução de teste, espere...
+1 arquivos de teste no total corresponderam ao padrão especificado.
+/Users/elianags/Documents/QaPlaywrightSauceDemo/QaPlaywrightSauceDemo.Tests/bin/Debug/net8.0/QaPlaywrightSauceDemo.Tests.dll
+NUnit Adapter 4.5.0.0: Test execution started
+Running all tests in /Users/elianags/Documents/QaPlaywrightSauceDemo/QaPlaywrightSauceDemo.Tests/bin/Debug/net8.0/QaPlaywrightSauceDemo.Tests.dll
+   NUnit3TestExecutor discovered 4 of 4 NUnit test cases using Current Discovery mode, Non-Explicit run
+[13:08:09] ▶️  Iniciando teste: Login_ComCamposVazios_DeveExibirErro
+[13:08:10] 🏁 Teste finalizado: Login_ComCamposVazios_DeveExibirErro - Status: Failed
+[13:08:10] 🔚 Browser fechado
+
+  Com falha Login_ComCamposVazios_DeveExibirErro [1 s]
+  Mensagem de erro:
+   Microsoft.Playwright.PlaywrightException : "RecordVideoSize" option requires "RecordVideoDir" to be specified
+  Rastreamento de pilha:
+     at Microsoft.Playwright.Core.Browser.GetVideoArgs(String recordVideoDir, RecordVideoSize recordVideoSize) in /_/src/Playwright/Core/Browser.cs:line 199
+   at Microsoft.Playwright.Core.Browser.NewContextAsync(BrowserNewContextOptions options) in /_/src/Playwright/Core/Browser.cs:line 95
+   at QaPlaywrightSauceDemo.Support.BaseTest.SetUp() in /Users/elianags/Documents/QaPlaywrightSauceDemo/QaPlaywrightSauceDemo.Tests/Support/BaseTest.cs:line 42
+   at NUnit.Framework.Internal.TaskAwaitAdapter.GenericAdapter`1.BlockUntilCompleted()
+   at NUnit.Framework.Internal.MessagePumpStrategy.NoMessagePumpStrategy.WaitForCompletion(AwaitAdapter awaiter)
+   at NUnit.Framework.Internal.AsyncToSyncAdapter.Await(Func`1 invoke)
+   at NUnit.Framework.Internal.Commands.SetUpTearDownItem.RunSetUpOrTearDownMethod(TestExecutionContext context, IMethodInfo method)
+   at NUnit.Framework.Internal.Commands.SetUpTearDownItem.RunSetUp(TestExecutionContext context)
+   at NUnit.Framework.Internal.Commands.SetUpTearDownCommand.<>c__DisplayClass0_0.<.ctor>b__0(TestExecutionContext context)
+   at NUnit.Framework.Internal.Commands.BeforeAndAfterTestCommand.<>c__DisplayClass1_0.<Execute>b__0()
+   at NUnit.Framework.Internal.Commands.DelegatingTestCommand.RunTestMethodInThreadAbortSafeZone(TestExecutionContext context, Action action)
+
+  Mensagens de saída padrão:
+ [13:08:09] ▶️  Iniciando teste: Login_ComCamposVazios_DeveExibirErro
+ [13:08:10] 🏁 Teste finalizado: Login_ComCamposVazios_DeveExibirErro - Status: Failed
+ [13:08:10] 🔚 Browser fechado
+
+
+[13:08:10] ▶️  Iniciando teste: Login_ComCredenciaisValidas_DeveSerBemSucedido
+[13:08:11] 🏁 Teste finalizado: Login_ComCredenciaisValidas_DeveSerBemSucedido - Status: Failed
+[13:08:11] 🔚 Browser fechado
+
+[13:08:11] ▶️  Iniciando teste: Login_ComSenhaInvalida_DeveExibirErro
+[13:08:11] 🏁 Teste finalizado: Login_ComSenhaInvalida_DeveExibirErro - Status: Failed
+[13:08:12] 🔚 Browser fechado
+
+  Com falha Login_ComCredenciaisValidas_DeveSerBemSucedido [691 ms]
+  Mensagem de erro:
+   Microsoft.Playwright.PlaywrightException : "RecordVideoSize" option requires "RecordVideoDir" to be specified
+  Rastreamento de pilha:
+     at Microsoft.Playwright.Core.Browser.GetVideoArgs(String recordVideoDir, RecordVideoSize recordVideoSize) in /_/src/Playwright/Core/Browser.cs:line 199
+   at Microsoft.Playwright.Core.Browser.NewContextAsync(BrowserNewContextOptions options) in /_/src/Playwright/Core/Browser.cs:line 95
+   at QaPlaywrightSauceDemo.Support.BaseTest.SetUp() in /Users/elianags/Documents/QaPlaywrightSauceDemo/QaPlaywrightSauceDemo.Tests/Support/BaseTest.cs:line 42
+   at NUnit.Framework.Internal.TaskAwaitAdapter.GenericAdapter`1.BlockUntilCompleted()
+   at NUnit.Framework.Internal.MessagePumpStrategy.NoMessagePumpStrategy.WaitForCompletion(AwaitAdapter awaiter)
+   at NUnit.Framework.Internal.AsyncToSyncAdapter.Await(Func`1 invoke)
+   at NUnit.Framework.Internal.Commands.SetUpTearDownItem.RunSetUpOrTearDownMethod(TestExecutionContext context, IMethodInfo method)
+   at NUnit.Framework.Internal.Commands.SetUpTearDownItem.RunSetUp(TestExecutionContext context)
+   at NUnit.Framework.Internal.Commands.SetUpTearDownCommand.<>c__DisplayClass0_0.<.ctor>b__0(TestExecutionContext context)
+   at NUnit.Framework.Internal.Commands.BeforeAndAfterTestCommand.<>c__DisplayClass1_0.<Execute>b__0()
+   at NUnit.Framework.Internal.Commands.DelegatingTestCommand.RunTestMethodInThreadAbortSafeZone(TestExecutionContext context, Action action)
+
+  Mensagens de saída padrão:
+ [13:08:10] ▶️  Iniciando teste: Login_ComCredenciaisValidas_DeveSerBemSucedido
+ [13:08:11] 🏁 Teste finalizado: Login_ComCredenciaisValidas_DeveSerBemSucedido - Status: Failed
+ [13:08:11] 🔚 Browser fechado
+
+
+  Com falha Login_ComSenhaInvalida_DeveExibirErro [720 ms]
+  Mensagem de erro:
+   Microsoft.Playwright.PlaywrightException : "RecordVideoSize" option requires "RecordVideoDir" to be specified
+  Rastreamento de pilha:
+     at Microsoft.Playwright.Core.Browser.GetVideoArgs(String recordVideoDir, RecordVideoSize recordVideoSize) in /_/src/Playwright/Core/Browser.cs:line 199
+   at Microsoft.Playwright.Core.Browser.NewContextAsync(BrowserNewContextOptions options) in /_/src/Playwright/Core/Browser.cs:line 95
+   at QaPlaywrightSauceDemo.Support.BaseTest.SetUp() in /Users/elianags/Documents/QaPlaywrightSauceDemo/QaPlaywrightSauceDemo.Tests/Support/BaseTest.cs:line 42
+   at NUnit.Framework.Internal.TaskAwaitAdapter.GenericAdapter`1.BlockUntilCompleted()
+   at NUnit.Framework.Internal.MessagePumpStrategy.NoMessagePumpStrategy.WaitForCompletion(AwaitAdapter awaiter)
+   at NUnit.Framework.Internal.AsyncToSyncAdapter.Await(Func`1 invoke)
+   at NUnit.Framework.Internal.Commands.SetUpTearDownItem.RunSetUpOrTearDownMethod(TestExecutionContext context, IMethodInfo method)
+   at NUnit.Framework.Internal.Commands.SetUpTearDownItem.RunSetUp(TestExecutionContext context)
+   at NUnit.Framework.Internal.Commands.SetUpTearDownCommand.<>c__DisplayClass0_0.<.ctor>b__0(TestExecutionContext context)
+   at NUnit.Framework.Internal.Commands.BeforeAndAfterTestCommand.<>c__DisplayClass1_0.<Execute>b__0()
+   at NUnit.Framework.Internal.Commands.DelegatingTestCommand.RunTestMethodInThreadAbortSafeZone(TestExecutionContext context, Action action)
+
+  Mensagens de saída padrão:
+ [13:08:11] ▶️  Iniciando teste: Login_ComSenhaInvalida_DeveExibirErro
+ [13:08:11] 🏁 Teste finalizado: Login_ComSenhaInvalida_DeveExibirErro - Status: Failed
+ [13:08:12] 🔚 Browser fechado
+
+
+[13:08:12] ▶️  Iniciando teste: Login_ComUsuarioBloqueado_DeveExibirErro
+[13:08:12] 🏁 Teste finalizado: Login_ComUsuarioBloqueado_DeveExibirErro - Status: Failed
+[13:08:12] 🔚 Browser fechado
+
+NUnit Adapter 4.5.0.0: Test execution complete
+  Com falha Login_ComUsuarioBloqueado_DeveExibirErro [685 ms]
+  Mensagem de erro:
+   Microsoft.Playwright.PlaywrightException : "RecordVideoSize" option requires "RecordVideoDir" to be specified
+  Rastreamento de pilha:
+     at Microsoft.Playwright.Core.Browser.GetVideoArgs(String recordVideoDir, RecordVideoSize recordVideoSize) in /_/src/Playwright/Core/Browser.cs:line 199
+   at Microsoft.Playwright.Core.Browser.NewContextAsync(BrowserNewContextOptions options) in /_/src/Playwright/Core/Browser.cs:line 95
+   at QaPlaywrightSauceDemo.Support.BaseTest.SetUp() in /Users/elianags/Documents/QaPlaywrightSauceDemo/QaPlaywrightSauceDemo.Tests/Support/BaseTest.cs:line 42
+   at NUnit.Framework.Internal.TaskAwaitAdapter.GenericAdapter`1.BlockUntilCompleted()
+   at NUnit.Framework.Internal.MessagePumpStrategy.NoMessagePumpStrategy.WaitForCompletion(AwaitAdapter awaiter)
+   at NUnit.Framework.Internal.AsyncToSyncAdapter.Await(Func`1 invoke)
+   at NUnit.Framework.Internal.Commands.SetUpTearDownItem.RunSetUpOrTearDownMethod(TestExecutionContext context, IMethodInfo method)
+   at NUnit.Framework.Internal.Commands.SetUpTearDownItem.RunSetUp(TestExecutionContext context)
+   at NUnit.Framework.Internal.Commands.SetUpTearDownCommand.<>c__DisplayClass0_0.<.ctor>b__0(TestExecutionContext context)
+   at NUnit.Framework.Internal.Commands.BeforeAndAfterTestCommand.<>c__DisplayClass1_0.<Execute>b__0()
+   at NUnit.Framework.Internal.Commands.DelegatingTestCommand.RunTestMethodInThreadAbortSafeZone(TestExecutionContext context, Action action)
+
+  Mensagens de saída padrão:
+ [13:08:12] ▶️  Iniciando teste: Login_ComUsuarioBloqueado_DeveExibirErro
+ [13:08:12] 🏁 Teste finalizado: Login_ComUsuarioBloqueado_DeveExibirErro - Status: Failed
+ [13:08:12] 🔚 Browser fechado
+
+
+
+Falha na Execução de Teste.
+Total de testes: 4
+     Com falha: 4
+Tempo total: 3,6762 Segundos
